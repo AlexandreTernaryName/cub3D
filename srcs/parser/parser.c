@@ -52,7 +52,6 @@ int	item_count(char **map, int *error, int *start, t_map *tm)
 {
 	int	i;
 	int	cnt;
-	int	flag;
 
 	if (!map || !(*map))
 		return (0);
@@ -64,7 +63,6 @@ int	item_count(char **map, int *error, int *start, t_map *tm)
 	if (!is_valid_border_line(map[i], error, map[i + 1]))
 		return (0);
 	i++;
-	flag = 0;
 	while (map[i] && !is_space(map[i]))
 	{
 		if (!is_valid_line(error, map, i, &cnt))
